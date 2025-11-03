@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="MauiApp2.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Бой против монстра">
+
+    <Grid RowDefinitions="Auto, Auto, Auto, *"
+          ColumnDefinitions="*"
+          Padding="30"
+          RowSpacing="15">
+
+        
+        <Label Grid.Row="0"
+               Text="Бой против монстра"
+               HorizontalOptions="Center"
+               FontSize="20"
+               FontAttributes="Bold"
+               TextColor="Black"/>
+
+        
+        <Grid Grid.Row="1" ColumnDefinitions="*, Auto, *" ColumnSpacing="0">
+            
+            
+            <Frame Grid.Column="0"
+                   BackgroundColor="White"
+                   BorderColor="Gray"
+                   CornerRadius="5"
+                   Padding="15"
+                   HorizontalOptions="Fill">
+                <StackLayout Spacing="10">
+                    <Label Text="Игрок"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="Black"
+                           HorizontalOptions="Start"/>
+                    <Label Text="HP: 100 / 100"
+                           FontSize="14"
+                           TextColor="Black"
+                           HorizontalOptions="Start"/>
+                   
+                    <BoxView HeightRequest="2"
+                             BackgroundColor="Blue"
+                             HorizontalOptions="Fill"/>
+                    <Label Text="Скор: 5/12"
+                           FontSize="14"
+                           TextColor="Gray"
+                           HorizontalOptions="Start"/>
+                </StackLayout>
+            </Frame>
+
+            <BoxView Grid.Column="1"
+                     WidthRequest="2"
+                     BackgroundColor="Black"
+                     VerticalOptions="Fill"
+                     Margin="10,0"/>
+
+            <Frame Grid.Column="2"
+                   BackgroundColor="White"
+                   BorderColor="Gray"
+                   CornerRadius="5"
+                   Padding="15"
+                   HorizontalOptions="Fill">
+                <StackLayout Spacing="10">
+                    <Label Text="Монстр"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="Black"
+                           HorizontalOptions="Start"/>
+                    <Label Text="HP: 50 / 50"
+                           FontSize="14"
+                           TextColor="Black"
+                           HorizontalOptions="Start"/>
+                    
+                    <BoxView HeightRequest="2"
+                             BackgroundColor="Blue"
+                             HorizontalOptions="Fill"/>
+                    <Label Text="Скор: 5/10"
+                           FontSize="14"
+                           TextColor="Gray"
+                           HorizontalOptions="Start"/>
+                </StackLayout>
+            </Frame>
+        </Grid>
+
+        
+        <FlexLayout Grid.Row="2"
+                    JustifyContent="Center"
+                    Wrap="Wrap"
+                    AlignItems="Center"
+                    Direction="Row">
+
+            <Button Text="Атаковать"
+                    IsEnabled="False"
+                    BackgroundColor="LightGray"
+                    TextColor="Black"
+                    CornerRadius="5"
+                    Padding="20,10"
+                    FontSize="14"
+                    Margin="0,0,10,0"/>
+
+            <Button Text="Вылечиться"
+                    IsEnabled="False"
+                    BackgroundColor="LightGray"
+                    TextColor="Black"
+                    CornerRadius="5"
+                    Padding="20,10"
+                    FontSize="14"
+                    Margin="0,0,10,0"/>
+
+            <Button Text="Супер-атака"
+                    IsEnabled="False"
+                    BackgroundColor="LightGray"
+                    TextColor="Black"
+                    CornerRadius="5"
+                    Padding="20,10"
+                    FontSize="14"
+                    Margin="0,0,10,0"/>
+
+            <Button Text="Новая игра"
+                    IsEnabled="True"
+                    BackgroundColor="LightBlue"
+                    TextColor="Black"
+                    CornerRadius="5"
+                    Padding="20,10"
+                    FontSize="14"/>
+
+        </FlexLayout>
+
+       
+        <Frame Grid.Row="3"
+               BorderColor="Gray"
+               BackgroundColor="White"
+               CornerRadius="5"
+               Padding="10"
+               HorizontalOptions="Fill"
+               VerticalOptions="Fill">
+            <Label Text="Бой начат..."
+                   FontSize="14"
+                   TextColor="Black"
+                   HorizontalOptions="Start"
+                   VerticalOptions="Start"/>
+        </Frame>
+
+    </Grid>
+</ContentPage>
